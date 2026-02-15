@@ -1,0 +1,34 @@
+{
+  "name": "openclaw-opencode-free",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin for OpenCode Zen free models (no API key required)",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "openclaw.plugin.json"
+  ],
+  "keywords": [
+    "openclaw",
+    "opencode",
+    "free",
+    "glm",
+    "kimi",
+    "minimax",
+    "ai",
+    "llm"
+  ],
+  "license": "MIT",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "install": {
+      "localPath": ".",
+      "defaultChoice": "npm"
+    }
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.24"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "openclaw-opencode-free",
+  "description": "OpenCode Zen free models provider with integrated proxy (no API key required)",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "proxyPort": {
+        "type": "number",
+        "description": "Local proxy server port (default: 18080)",
+        "default": 18080
+      },
+      "autoStartProxy": {
+        "type": "boolean",
+        "description": "Automatically start proxy server with OpenClaw gateway",
+        "default": true
+      }
+    }
+  }
+}
